@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joker's Chaos - 3D Game</title>
+</head>
+
+<body>
+  <div id="game-container">
+    <div id="score-display">Score: 0</div>
+    <div id="health-display">
+      Health: 100
+      <span>(Press F to use special attack)</span>
+      <div class="health-bar">
+        <div class="health-fill"></div>
+      </div>
+    </div>
+    <div id="game-over">
+      <h1>GAME OVER</h1>
+      <h2>Final Score: <span id="final-score">0</span></h2>
+      <button id="restart-button" style="padding: 10px 20px; font-size: 20px; background-color: #4a148c; color: #fff; border: none; border-radius: 5px; cursor: pointer;">Play Again</button>
+    </div>
+    <div id="start-screen">
+      <h1 id="title">JOKER'S CHAOS</h1>
+      <button id="play-button">START GAME</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+   <div id="mobile-controls">
+   <button id="btn-up">&#9650;</button>
+   <div class="left-right">
+     <button id="btn-left">&#9664;</button>
+     <button id="btn-right">&#9654;</button>
+   </div>
+  <button id="btn-down">&#9660;</button>
+   <button id="btn-attack">F</button>
+ </div>
